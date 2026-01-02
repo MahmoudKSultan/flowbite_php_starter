@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modal Transitions - Multiple Animation Types */
+@layer components {
+  /* Default fade animation */
+  .modal-content {
+    animation: modalFadeIn 0.3s ease-out;
+  }
+  
+  /* Fade In */
+  .modal-fade {
+    animation: modalFadeIn 0.3s ease-out;
+  }
+  
+  /* Slide Down from Top */
+  .modal-slide-top {
+    animation: modalSlideTop 0.4s ease-out;
+  }
+  
+  /* Slide Up from Bottom */
+  .modal-slide-bottom {
+    animation: modalSlideBottom 0.4s ease-out;
+  }
+  
+  /* Slide In from Left */
+  .modal-slide-left {
+    animation: modalSlideLeft 0.4s ease-out;
+  }
+  
+  /* Slide In from Right */
+  .modal-slide-right {
+    animation: modalSlideRight 0.4s ease-out;
+  }
+  
+  /* Zoom In */
+  .modal-zoom {
+    animation: modalZoomIn 0.3s ease-out;
+  }
+  
+  /* Zoom Out */
+  .modal-zoom-out {
+    animation: modalZoomOut 0.3s ease-out;
+  }
+  
+  /* Flip Horizontal */
+  .modal-flip-h {
+    animation: modalFlipHorizontal 0.5s ease-out;
+  }
+  
+  /* Flip Vertical */
+  .modal-flip-v {
+    animation: modalFlipVertical 0.5s ease-out;
+  }
+  
+  /* Bounce In */
+  .modal-bounce {
+    animation: modalBounce 0.6s ease-out;
+  }
+  
+  /* Rotate In */
+  .modal-rotate {
+    animation: modalRotate 0.5s ease-out;
+  }
+}
+
+/* Flowbite Modal Backdrop Transition */
+[data-modal-backdrop] {
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Keyframe Animations */
+
+/* Fade In */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Slide Down from Top */
+@keyframes modalSlideTop {
+  from {
+    opacity: 0;
+    transform: translateY(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide Up from Bottom */
+@keyframes modalSlideBottom {
+  from {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide In from Left */
+@keyframes modalSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Slide In from Right */
+@keyframes modalSlideRight {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Zoom In */
+@keyframes modalZoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Zoom Out */
+@keyframes modalZoomOut {
+  from {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Flip Horizontal */
+@keyframes modalFlipHorizontal {
+  from {
+    opacity: 0;
+    transform: perspective(1000px) rotateY(-90deg);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1000px) rotateY(0deg);
+  }
+}
+
+/* Flip Vertical */
+@keyframes modalFlipVertical {
+  from {
+    opacity: 0;
+    transform: perspective(1000px) rotateX(-90deg);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1000px) rotateX(0deg);
+  }
+}
+
+/* Bounce In */
+@keyframes modalBounce {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) translateY(-50px);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05) translateY(0);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Rotate In */
+@keyframes modalRotate {
+  from {
+    opacity: 0;
+    transform: rotate(-180deg) scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+/* Ensure modal container has transition */
+[id*="modal"]:not(.hidden) {
+  animation: modalBackdropFadeIn 0.3s ease-out;
+}
+
+@keyframes modalBackdropFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

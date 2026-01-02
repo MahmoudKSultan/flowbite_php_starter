@@ -1,0 +1,14 @@
+{
+  "name": "php-tailwind-flowbite",
+  "description": "PHP project with TailwindCSS and Flowbite",
+  "type": "project",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
+
